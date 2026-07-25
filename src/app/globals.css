@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* MemoryBook design tokens. Warm, archival, calm — this is a keepsake, not a
+   dashboard. Tune here; components reference the semantic names. */
+@theme {
+  --color-parchment: #faf6ef;
+  --color-ink: #2b2723;
+  --color-sepia: #8a6d4b;
+  --color-sepia-soft: #b9a184;
+  --color-accent: #7c5a3a;
+  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: var(--color-parchment);
+  color: var(--color-ink);
+  font-feature-settings: "liga" 1, "kern" 1;
+}
